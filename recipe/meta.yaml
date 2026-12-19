@@ -3,7 +3,7 @@
 
 package:
   name: r-rsclient
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e4d6a9afa25e41d94a89157ec24e881a7e7f41c27c62b6bb004041676c6564ad
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
